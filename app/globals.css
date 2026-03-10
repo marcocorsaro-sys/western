@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FAF0E6;
+    --foreground: #2C1810;
+    --card: #FFFFFF;
+    --card-foreground: #2C1810;
+    --border: #D2B48C;
+    --muted: #F5E6D3;
+    --muted-foreground: #6B4E37;
+    --accent: #A0522D;
+    --accent-foreground: #FAF0E6;
+  }
+
+  .dark {
+    --background: #1A1410;
+    --foreground: #F5E6D3;
+    --card: #2C2218;
+    --card-foreground: #F5E6D3;
+    --border: #4A3728;
+    --muted: #3A2E24;
+    --muted-foreground: #B8A090;
+    --accent: #CD853F;
+    --accent-foreground: #1A1410;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-leather {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2691E 100%);
+  }
+
+  .bg-western-gradient {
+    background: linear-gradient(180deg, rgba(160, 82, 45, 0.05) 0%, rgba(250, 240, 230, 0) 100%);
+  }
+
+  .border-rope {
+    border-image: repeating-linear-gradient(
+      90deg,
+      #D2B48C 0px,
+      #D2B48C 8px,
+      transparent 8px,
+      transparent 12px
+    ) 1;
+  }
+}
+
+/* Animation classes */
+@layer utilities {
+  .animate-in {
+    animation: fadeSlideIn 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

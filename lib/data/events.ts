@@ -1,0 +1,233 @@
+import type { Event } from '../types';
+
+export const events: Event[] = [
+  // ---- FIERE ----
+  {
+    id: 'fieracavalli-verona-2026',
+    title: 'Fieracavalli Verona',
+    date: '2026-11-05',
+    endDate: '2026-11-08',
+    location: 'Veronafiere, Verona',
+    region: 'Veneto',
+    type: 'fiera',
+    description:
+      'La fiera equestre piu importante d\'Italia e tra le piu grandi al mondo. Padiglioni dedicati al western con esibizioni di reining, cutting e ranch sorting. Oltre 160.000 visitatori ogni anno.',
+    link: 'https://www.fieracavalli.it',
+    lat: 45.4299,
+    lng: 10.9783,
+  },
+  {
+    id: 'cremona-horse-show-2026',
+    title: 'Fiere Zootecniche Internazionali di Cremona — Sezione Equina',
+    date: '2026-11-28',
+    endDate: '2026-11-30',
+    location: 'CremonaFiere, Cremona',
+    region: 'Lombardia',
+    type: 'fiera',
+    description:
+      'Storica fiera zootecnica con una sezione equina sempre piu orientata al western. Esposizioni di Quarter Horse, Paint e Appaloosa italiani.',
+    lat: 45.1381,
+    lng: 10.0254,
+  },
+  {
+    id: 'bologna-horse-fair-2026',
+    title: 'Bologna Horse Fair',
+    date: '2026-03-20',
+    endDate: '2026-03-22',
+    location: 'BolognaFiere, Bologna',
+    region: 'Emilia-Romagna',
+    type: 'fiera',
+    description:
+      'Salone dedicato al mondo equestre con ampia area western. Dimostrazioni dal vivo, stand di sellerie e attrezzature, e seminari tecnici sulle discipline ranch.',
+    lat: 44.5131,
+    lng: 11.3469,
+  },
+
+  // ---- COMPETIZIONI NRHA / IRHA ----
+  {
+    id: 'nrha-italian-derby-2026',
+    title: 'NRHA Italian Derby',
+    date: '2026-04-15',
+    endDate: '2026-04-19',
+    location: 'Cremona',
+    region: 'Lombardia',
+    type: 'competizione',
+    discipline: 'reining',
+    description:
+      'Il Derby Italiano NRHA e uno degli eventi di reining piu prestigiosi in Europa. Partecipano i migliori cavalli di 4-5-6 anni guidati da professionisti e non-pro.',
+    lat: 45.1381,
+    lng: 10.0254,
+  },
+  {
+    id: 'irha-futurity-2026',
+    title: 'IRHA Futurity',
+    date: '2026-10-08',
+    endDate: '2026-10-12',
+    location: 'Cremona',
+    region: 'Lombardia',
+    type: 'competizione',
+    discipline: 'reining',
+    description:
+      'Il Futurity IRHA e l\'evento dell\'anno per i reiner italiani. Cavalli di 3 anni si esibiscono per la prima volta in una competizione ufficiale di alto livello.',
+    lat: 45.1381,
+    lng: 10.0254,
+  },
+  {
+    id: 'campionati-nazionali-fise-western-2026',
+    title: 'Campionati Nazionali FISE Western',
+    date: '2026-09-18',
+    endDate: '2026-09-21',
+    location: 'Arezzo Equestrian Centre, Arezzo',
+    region: 'Toscana',
+    type: 'competizione',
+    discipline: 'reining',
+    description:
+      'I Campionati Nazionali della Federazione Italiana Sport Equestri — sezione western. Tutte le discipline western riconosciute dalla FISE in un unico grande evento.',
+    lat: 43.4636,
+    lng: 11.8786,
+  },
+
+  // ---- SPETTACOLI ----
+  {
+    id: 'sorrento-western-show-2026',
+    title: 'Sorrento Western Show',
+    date: '2026-06-12',
+    endDate: '2026-06-14',
+    location: 'Sorrento',
+    region: 'Campania',
+    type: 'spettacolo',
+    description:
+      'Spettacolo western sulla costiera sorrentina con esibizioni di trick riding, reining freestyle e musica country dal vivo. Un evento che unisce turismo e passione equestre.',
+    lat: 40.6263,
+    lng: 14.3758,
+  },
+  {
+    id: 'roma-western-festival-2026',
+    title: 'Roma Western Festival',
+    date: '2026-05-22',
+    endDate: '2026-05-24',
+    location: 'Capannelle Ippodromo, Roma',
+    region: 'Lazio',
+    type: 'spettacolo',
+    description:
+      'Festival western alle porte di Roma con rodeo exhibition, mercatino country, cibo tex-mex e concerti. Ingresso gratuito per i bambini sotto i 12 anni.',
+    lat: 41.8357,
+    lng: 12.5601,
+  },
+
+  // ---- RANCH SORTING & TEAM PENNING ----
+  {
+    id: 'ranch-sorting-toscana-2026',
+    title: 'Trofeo Toscano Ranch Sorting',
+    date: '2026-04-04',
+    endDate: '2026-04-05',
+    location: 'Ranch La Quercia, Grosseto',
+    region: 'Toscana',
+    type: 'competizione',
+    discipline: 'ranch-sorting',
+    description:
+      'Tappa del circuito regionale toscano di Ranch Sorting. Categorie Open, Intermediate e Novice. Iscrizioni entro il 28 marzo.',
+    lat: 42.7635,
+    lng: 11.1097,
+  },
+  {
+    id: 'team-penning-sardegna-2026',
+    title: 'Sardinia Team Penning Challenge',
+    date: '2026-05-09',
+    endDate: '2026-05-10',
+    location: 'Centro Ippico Sa Mandra, Alghero',
+    region: 'Sardegna',
+    type: 'competizione',
+    discipline: 'team-penning',
+    description:
+      'Gara di Team Penning nel cuore della Sardegna. Tre cavalieri collaborano per separare e recintare i vitelli nel minor tempo possibile.',
+    lat: 40.5587,
+    lng: 8.3190,
+  },
+  {
+    id: 'ranch-sorting-veneto-2026',
+    title: 'Coppa Veneta Ranch Sorting',
+    date: '2026-06-20',
+    endDate: '2026-06-21',
+    location: 'Maneggio Il Mustang, Padova',
+    region: 'Veneto',
+    type: 'competizione',
+    discipline: 'ranch-sorting',
+    description:
+      'Seconda tappa della Coppa Veneta di Ranch Sorting. Binomi e coppie si sfidano in un format a tempo con penalita. Aperta a tutte le razze.',
+    lat: 45.4064,
+    lng: 11.8768,
+  },
+  {
+    id: 'team-penning-puglia-2026',
+    title: 'Salento Team Penning Cup',
+    date: '2026-07-11',
+    endDate: '2026-07-12',
+    location: 'Masseria Cavallerizza, Lecce',
+    region: 'Puglia',
+    type: 'competizione',
+    discipline: 'team-penning',
+    description:
+      'Competizione di Team Penning nella campagna salentina. Evento conviviale con barbecue serale e musica country.',
+    lat: 40.3516,
+    lng: 18.1718,
+  },
+
+  // ---- CLINIC ----
+  {
+    id: 'clinic-todd-bergen-2026',
+    title: 'Clinic di Reining con Todd Bergen',
+    date: '2026-03-28',
+    endDate: '2026-03-30',
+    location: 'Centro Ippico Le Siepi, Bologna',
+    region: 'Emilia-Romagna',
+    type: 'clinic',
+    discipline: 'reining',
+    description:
+      'Clinic intensivo di tre giorni con il trainer americano Todd Bergen, NRHA Million Dollar Rider. Posti limitati a 15 binomi. Auditori ammessi.',
+    lat: 44.4949,
+    lng: 11.3426,
+  },
+  {
+    id: 'clinic-ranch-versatility-2026',
+    title: 'Clinic Ranch Versatility — Metodo Americano',
+    date: '2026-05-15',
+    endDate: '2026-05-17',
+    location: 'Agriturismo Il Cavaliere, Siena',
+    region: 'Toscana',
+    type: 'clinic',
+    discipline: 'versatility-ranch-horse',
+    description:
+      'Tre giornate dedicate al Versatility Ranch Horse con un trainer dal Texas. Si lavorera su trail, ranch riding e cow work. Adatto a cavalieri intermedi e avanzati.',
+    lat: 43.3188,
+    lng: 11.3308,
+  },
+  {
+    id: 'clinic-barrel-racing-2026',
+    title: 'Speed Event Clinic — Barrel Racing & Pole Bending',
+    date: '2026-07-03',
+    endDate: '2026-07-05',
+    location: 'Ranch dei Briganti, Latina',
+    region: 'Lazio',
+    type: 'clinic',
+    discipline: 'barrel-racing',
+    description:
+      'Clinic sugli speed event con focus su barrel racing e pole bending. Analisi video, lavoro in sella e sessioni teoriche. Aperto a tutti i livelli.',
+    lat: 41.4676,
+    lng: 12.9036,
+  },
+  {
+    id: 'cutting-championship-umbria-2026',
+    title: 'Umbria Cutting Championship',
+    date: '2026-08-22',
+    endDate: '2026-08-23',
+    location: 'Centro Equestre Valnerina, Terni',
+    region: 'Umbria',
+    type: 'competizione',
+    discipline: 'cutting',
+    description:
+      'Campionato regionale di Cutting nella verde Valnerina. Categorie Open, Non-Pro e Youth. Monta obbligatoria su bovini freschi.',
+    lat: 42.5636,
+    lng: 12.6427,
+  },
+];
